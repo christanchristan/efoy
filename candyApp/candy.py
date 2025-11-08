@@ -32,14 +32,16 @@ def translation_dictionary(lang):
        
          'all_pages':'''ገጥ''',
          'all_aboutus':'''ስለኛ''',
-         'all_aboutus1':'''እንኳን ወደ ዘማሪ ተስፋ ሚካኤል ድህረ-ገጽ በሰላም መጣቹ''',
+         'all_aboutus1':'''ኤፎይና ጓደኞቹ የክርስቲያን አፖሎጀቲክ ድህረ-ገጽ ''',
 
-         'all_aboutus2':'''ተስፋሚካኤል ነዋየ ቀድሳት ኦንላይን መሸጫ ትኩረቱን የቤተክርስትያናችን ንዋየ ቅድሳት ላይ አድርጎ የሚሰራ  መገበያያ  የኦንላይን ድህረ-ገጽ ነዉ ነው።sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate id est laborum.''',
+         'all_aboutus2':'''ኤፎይና ጓደኞቹ የክርስቲያን አፖሎጀቲክ ድህረ-ገጽ 
+          ድህረገፅ 
+   exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate id est laborum.''',
 
          'all_aboutus3':'''Ius ferri velit sanctus cu, sed at soleat accusata. Dictas prompta et Ut placerat legendos interpre.Donec vitae sapien ut libero venenatis faucibus. Nullam quis ante Etiam sit amet orci eget. Quis commodo odio aenean sed adipiscing. Turpis massa tincidunt dui ut ornare lectus. Auctor elit sed vulputate mi sit amet. Commodo consequat. Duis aute irure dolor in reprehenderit in voluptate id est laborum.''',
 
         'all_aboutus4':'''What We Provide? አቅርቦታችን''',
-       'all_aboutus5':'''ተስፋሚካኤል ነዋየ ቀድሳት መሸጫ''',
+       'all_aboutus5':'''ኤፎይና ጓደኞቹ የክርስቲያን አፖሎጀቲክ ድህረ-ገጽ ''',
         'all_aboutus6':'''ብዚሀ ግጥ  እናንት የሚየስተምሩ but the majority have suffered alteration in some form''',
              'all_aboutus7':'''የብልጠ እንብብ''',
               'all_aboutus8':'''ተልቅ ሰጦታ''',
@@ -51,7 +53,7 @@ def translation_dictionary(lang):
 
                   ''',
 
-                   'base':'''ተስፋሚካኤል ነዋየ ቀድሳት ኦንላይን መሸጫ''',
+                   'base':''' የክርስቲያን አፖሎጀቲክ ድህረ-ገጽ''',
  'all_base1':'''Sale Off''',
  'all_base2':'''Add to cart''',
  'all_base3':'''Vendor''',
@@ -59,43 +61,100 @@ def translation_dictionary(lang):
  'all_base5':'''>MFG:''',
  'all_base6':''' Jun 4.2022''',
 
- 'all_base7':''' ተስፋሚካኤል ነዋየ ቀድሳት ኦንላይን መሸጫ ''',
+ 'all_base7':''' ኤፎይና ጓደኞቹ የክርስቲያን አፖሎጀቲክ ድህረ-ገጽ  ''',
  'all_base8':''' ስለእኛ''',
  'all_base9':'''wu''',
 
  'all_base10':'''አግኙን
  ''',
- 'all_base11':'''ተስፋሚካኤል ነዋየ ቀድሳት ኦንላይን መሸጫ የናንተ ምርጫ  ስልክ- +251 93 115 2713''',
+ 'all_base11':'''ኤፎይና ጓደኞቹ የክርስቲያን አፖሎጀቲክ ድህረ-ገጽ ''',
 
- 'all_base12':'''በገናዎቸን በተመጣጣኝ ዋጋ እንሰራለን
+ 'all_base14':'''ሁሉንም ፎሎዉ አድርጓቸዉ
 
 ''',
- 'all_base13':'''ምርጫቹ ስላደረርጋቹን እናመሰግናለለን''',
- 'all_base14':''' ስልክ ቁጥር +251 93 115 2713''',
- 'all_base15':'''እገዛ ከፈለጉ?የደዉሉልን::''',
+ 'all_base12':'''እንግዲህ በሕይወት ሆነን ብንኖር ወይም ብንሞት የጌታ ነን።ሮሜ 14:8''',
+ 'all_base13':''' እስልምናን ወደ መጣበት ለመመለስ የተነሱ የቁርጥ ቀን ልጆች (Sahih Muslim, Hadith 145)''',
+ 'all_base15':'''እገዛ ከፈለጉ ያናግሩን::''',
  'all_base16':'''ሁሉም ክፍል
  ''',
- 'all_base17':'''Football''',
+ 'all_base17':'''ሁሉም ክፍል''',
  'all_ baseacc':'''እካዉነትይ
  ''',
 
 
 
 
- 'all_baseh':'''መንፈሳዊ ግጥሞች''',
- 'all_baser':'''መንፈሳዊ ዜናዎች
+ 'all_baseh':'''ሙሃመድ ማነዉ''',
+ 'all_baser':'''አላህ ማነዉ
   ''',
- 'all_basen':'''በቅረቡ የመጡ ንዋየ ቅድሳት''',
-'all_basen1':'''በቅረቡ የመጡ ንዋየ ቅድሳት''',
-'all_basen1':'''በቅረቡ የመጡ ንዋየ ቅድሳት''',
-   'all_basen2':'''መንፈሳዊ ዜናዎች''',
-   'all_basen4':'''መንፈሳዊ ዜናዎች''',
+ 'all_basen':'''መንፈሳዊ ዜናዎች ''',
+'all_basen1':'''ጂሃድ ምንድነዉ''',
+'all_basen1':'''መንፈሳዊ ዜናዎች ''',
+   'all_basen2':'''መንፈሳዊ ዜናዎች ''',
+   'all_basen4':'''  መንፈሳዊ ዜናዎች''',
 
                 
-'all_baset':'''መንፈሳዊ ዜናዎች''',
- 'all_basep':''' የልደት መዝሙሮች''',
-'all_basecl':'''የስቅለት መዝሙሮቸ''',
-  'all_basec':''' የልደት መዝሙሮች''',
+'all_baset':'''ንጽጽራዊ ትምህርቶች''',
+
+ 'all_basep':''' እፎይ ''',
+'all_basecl':'''ማማየ ''',
+  'all_basec':'''ቢኒ ''',
+  'all_basedl':'''ቡሩክ ''',
+  'all_based2':'''ዮሃድ''',
+  'all_based10':'''ቆስጠንጢኖስ ''',
+  'all_based4':'''ብሩኬ ''',
+   'all_based24':'''ኤፌሶን ''',
+ 
+    'all_based6':'''አልረአድ ''',
+       'all_based7':''' ለምለም ''',
+         'all_based8':'''ዮሃንስ ''',
+           'all_based9':'''ቤላ ''',
+           'all_based12':'''ክርስትያን  ''',
+            'all_based11':'''አትናትዮስ ''',
+              'all_based12':'''ናኑ ''',
+               
+                 'all_based13':'''  ቃል ስጋ ሆነ ''',
+                  'all_based28':'''  አርዲ
+ ''',
+
+               'all_based14':''' ጓ ''',
+                'all_based16':''' ቲጂ ''',
+                 'all_based15':''' ሳሂ ''',
+                 'all_based17':'''  ኣላቲዮን''',
+                
+                   'all_based19':'''  አበባ ''',
+                      'all_based20':'''  ቃል ''',
+
+
+
+                         'all_based25':'''  ዮናታን ''',
+                          'all_based29':'''ክርስትያን ''',
+                          'all_based30':'''  ሚሳኤል ''',
+                          'all_based31':'''አቡየ ''',
+                          'all_based32':'''ኦሜጋ ''',
+                          'all_based33':'''Isaiah 48 Apologetics''',
+                             'all_based35':'''አናንሞስ ''',
+                          'all_based34':'''Defender of Orthodox ''',
+                 
+ 
+
+
+
+                          'all_based22':'''   የቪኪ ገጽ ''',
+                        'all_based23':'''  የጰላዲ ገጽ''',
+                       
+                  'all_based21':'''  የአርዲ
+ ገጽ''',
+  'all_based21':'''   የሃቢቢ
+ ገጽ''',
+
+
+          
+
+         'basefg':'''ምስክርነቶች''',      
+         'basefe':'''ምስክርነቶች''',          
+              
+              
   'all_basez':'''የስቅለት መዝሙሮቸ''',
   'l_base':'''ሪቪው''',
 
@@ -103,36 +162,28 @@ def translation_dictionary(lang):
 
 
 
+ 'all_basep0':'''ክፍል 1''',
+    'all_basep2':'''ክፍል 2''',
+ 'all_basep3':'''ክፍል 3''',
+  'all_basep4': '''ክፍል 4''',
+   'all_basep5':'''ክፍል 5''',
+   'all_basep6':'''ክፍል 6''',
+   'all_basep7': '''ክፍል 7''',
+  'all_basep8': '''ክፍል 8''',
+   'all_basep9':'''ክፍል 9''',
+   'all_basep10':'''ክፍል 10''',
+    'all_basep11':'''ክፍል 11''',
+ 'all_basep12':'''   ክፍል 12''',
+  'all_basep13':'''ክፍል 13''',
+    'all_basep14':'''ክፍል 14''',
+  'all_basep15': '''ክፍል 15''',
+   'all_basep16':  '''ክፍል 16''',
+   'all_basep7': '''ክፍል 7''',
+  'all_basep17': '''ክፍል 18''',
+   'all_basep18':'''ክፍል 19''',
+   'all_basep19': '''ክፍል 20''',
 
-
-
-
-   
-
-
-
- 'all_basep0':'''መዝሙር1''',
-    'all_basep2':'''መዝሙር1''',
- 'all_basep3':'''መዝሙር1''',
-  'all_basep4': '''መዝሙር1''',
-   'all_basep5':'''መዝሙር1''',
-   'all_basep6':'''መዝሙር1''',
-   'all_basep7': '''መዝሙር1''',
-  'all_basep8': '''መዝሙር1''',
-   'all_basep9':'''መዝሙር1''',
-   'all_basep10':'''መዝሙር1''',
-    'all_basep11':'''መዝሙር1''',
- 'all_basep12':'''   መዝሙር1''',
-  'all_basep13':'''መዝሙር1''',
-    'all_basep14':'''መዝሙር1''',
-  'all_basep15': '''መዝሙር1''',
-   'all_basep16':  '''መዝሙር1''',
-   'all_basep7': '''መዝሙር1''',
-  'all_basep17': '''መዝሙር1''',
-   'all_basep18':'''መዝሙር1''',
-   'all_basep19': '''መዝሙር1''',
-
-     'all_basep20': '''መዝሙር1''',
+     'all_basep20': '''ክፍል 21''',
 
 
 
@@ -140,58 +191,57 @@ def translation_dictionary(lang):
 
 
 
-'all_basec0':'''መዝሙር1''',
-    'all_basec2':'''መዝሙር1''',
- 'all_basec3':'''መዝሙር1''',
-  'all_basec4': '''መዝሙር1''',
-   'all_basec5':'''መዝሙር1''',
-   'all_basec6':'''መዝሙር1''',
-   'all_basec7': '''መዝሙር1''',
-  'all_basec8': '''መዝሙር1''',
-   'all_basec9':'''መዝሙር1''',
-   'all_basec10':'''መዝሙር1''',
-    'all_basec11':'''መዝሙር1''',
- 'all_basec12':'''  መዝሙር1''',
-  'all_basec13':'''መዝሙር1''',
-    'all_basec14':'''>መዝሙር1''',
-  'all_basec15': '''መዝሙር1''',
-   'all_basec16':  '''መዝሙር1''',
-   'all_basec7': '''መዝሙር1''',
-  'all_basec17': '''አመዝሙር1''',
-   'all_basec18':'''መዝሙር1''',
-   'all_basec19': '''መዝሙር1''',
+'all_basec0':'''ክፍል 1''',
+    'all_basec2':'''ክፍል 2   ''',
+ 'all_basec3':'''  ክፍል 3 ''',
+  'all_basec4': ''' ክፍል 4''',
+   'all_basec5':''' ክፍል 5 ''',
+   'all_basec6':''' ክፍል 6  ''',
+   'all_basec7': '''ክፍል 7 ''',
+  'all_basec8': '''ክፍል 8''',
+   'all_basec9':'''ክፍል 9''',
+   'all_basec10':'''ክፍል 10''',
+    'all_basec11':'''ክፍል 11''',
+ 'all_basec12':'''  ክፍል 12''',
+  'all_basec13':'''ክፍል 13''',
+    'all_basec14':'''>ክፍል 14''',
+  'all_basec15': '''ክፍል 15''',
+   'all_basec16':  '''ክፍል 16''',
+   'all_basec7': '''ክፍል 7''',
+  'all_basec17': '''ክፍል 18''',
+   'all_basec18':'''ክፍል 19''',
+   'all_basec19': '''ክፍል 20''',
 
-     'all_basec20': '''መዝሙር1''',
-
-
+     'all_basec20': '''ክፍል 21''',
 
 
 
-'all_basecl0':'''መዝሙር1''',
-    'all_basecl2':'''መዝሙር1''',
- 'all_basecl3':'''መዝሙር1''',
-  'all_basecl4': '''መዝሙር1''',
-   'all_basecl5':'''መዝሙር1''',
-   'all_basecl6':'''መዝሙር1''',
-   'all_basecl7': '''መዝሙር1''',
-  'all_basecl8': '''መዝሙር1''',
-   'all_basecl9':'''መዝሙር1''',
-   'all_basecl10':'''መዝሙር1''',
-    'all_basecl11':'''መዝሙር1''',
- 'all_basecl12':'''  መዝሙር1''',
-  'all_basecl13':'''መዝሙር1''',
-    'all_basecl14':'''መዝሙር1''',
-  'all_basecl15': '''መዝሙር1''',
-   'all_basecl16':  '''መዝሙር1''',
-   'all_basecll7': '''መዝሙር1''',
-  'all_basec17': '''መዝሙር1''',
-   'all_basecl18':'''መዝሙር1''',
-   'all_basecl19': '''መዝሙር1''',
-
-     'all_basecl20': '''መዝሙር1''',
-     'all_basesup': '''መዝሙር1''',
 
 
+'all_basecl0':'''ክፍል 1''',
+    'all_basecl2':'''ክፍል 2''',
+ 'all_basecl3':'''ክፍል 3''',
+  'all_basecl4': '''ክፍል 4''',
+   'all_basecl5':'''ክፍል 5''',
+   'all_basecl6':'''ክፍል 6''',
+   'all_basecl7': '''ክፍል 7''',
+  'all_basecl8': '''ክፍል 8''',
+   'all_basecl9':'''ክፍል 9''',
+   'all_basecl10':'''ክፍል 10''',
+    'all_basecl11':'''ክፍል 11''',
+ 'all_basecl12':'''  ክፍል 11''',
+  'all_basecl13':'''ክፍል 12''',
+    'all_basecl14':'''ክፍል 13''',
+  'all_basecl15': '''ክፍል 14''',
+   'all_basecl16':  '''ክፍል 15''',
+   'all_basecll7': '''ክፍል 16''',
+  'all_basec17': '''ክፍል 7''',
+   'all_basecl18':'''ክፍል 18''',
+   'all_basecl19': '''ክፍል 19''',
+
+     'all_basecl20': '''ክፍል 20''',
+      'all_basesup': '''ከእናንተ  ጋር ነን''',
+  
 
 
 'SUMMERY':'''ማጠቃለያ''',
@@ -202,13 +252,13 @@ def translation_dictionary(lang):
 'STANDING':'''አቋቋም''',
 
 'ACHIVE':'''ማሳካት''',
- 'all_basekk': '''ተስፋሚካኤል ነዋየ ቀድሳት ኦንላይን መሸጫ  ''',
+ 'all_basekk': '''l ''',
 
 
 
-        'all_implementation':'''Implementierung''',
+        'all_implementation':'''k''',
         'all_contact':'''Kontakt''',
-        'home_title':'''Übersetzungsrahmen für Django''',
+        'home_title':'''Merkato Debre Hayel Saint Raguel Church – Anqetse Birhan Sabbath School''',
         'home_description':'''Dies ist nur ein Beispiel für eine mehrsprachige Website''',
         'home_subject':'''Süßigkeiten übersetzen''',
         'home_info':'''Einfache und schnelle Möglichkeit, der Website Sprachen hinzuzufügen. Kostenlos für alle! Besuchen Sie die Website hier:''',
@@ -225,135 +275,178 @@ def translation_dictionary(lang):
              'all_main':'''main''',
         'all_home':'''home''',
        
+
+
+       'base': 'Christian Apologetics Website',
+'all_aboutus5': 'Efoy and Friends Christian Apologetics Website',
+'all_base12': 'So whether we live or die, we belong to the Lord. — Romans 14:8',
+'all_base13': 'The children of the Last Day who rose to return Islam to its origin (Sahih Muslim, Hadith 145)',
+'all_base15': 'Speak to us if you want help.',
          'all_pages':'''pages''',
          'all_aboutus':'''About we''',
-         'all_aboutus1':'''Wellcome to Afro Socker Ethiopia-''',
+         'all_aboutus1':'''j-''',
 
          'all_aboutus2':'''።sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate id est laborum.''',
 
          'all_aboutus3':'''Ius ferri velit sanctus cu, sed at soleat accusata. Dictas prompta et Ut placerat legendos interpre.Donec vitae sapien ut libero venenatis faucibus. Nullam quis ante Etiam sit amet orci eget. Quis commodo odio aenean sed adipiscing. Turpis massa tincidunt dui ut ornare lectus. Auctor elit sed vulputate mi sit amet. Commodo consequat. Duis aute irure dolor in reprehenderit in voluptate id est laborum.''',
 
         'all_aboutus4':'''What We Provide? ''',
-       'all_aboutus5':'''Best Prices & Offers''',
-        'all_aboutus6':'''There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form''',
+       'all_aboutus5':'''h''',
+        'all_aboutus6':'''i''',
              'all_aboutus7':'''Read more''',
               'all_aboutus8':'''Wide Assortment''',
                'all_aboutus9':'''here are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form''',
                 
-                 'all_aboutus11':'''Free Delivery''',
+                 'all_aboutus11':'''Free Service''',
 
-   'base':'''Afro Soccer Ethiopia''',
- 'all_base1':'''Sale Off''',
- 'all_base2':'''Add to cart''',
- 'all_base3':'''Vendor''',
- 'all_base4':'''FOOTBALL''',
+   'base':'''Effoy and Friends Christian Apologetics Website''',
+ 'all_base1':'''g''',
+ 'all_base2':'''f''',
+ 'all_base3':'''e''',
+ 'all_base4':'''d''',
  'all_base5':'''>MFG:''',
  'all_base6':''' Jun 4.2022''',
 
- 'all_base7':''' We promote local players ''',
+ 'all_base7':''' Effoy and Friends Christian Apologetics Website''',
  'all_base8':'''AboutUs ''',
  'all_base9':'''Home''',
 
  'all_base10':'''Contact Us''',
- 'all_base11':'''Afro soccer Ethiopia your best chaoice''',
+ 
+ 'all_base11':'''Effoy and Friends Christian Apologetics Website ''',
 
- 'all_base12':'''we promote local football players to the world''',
- 'all_base13':'''we thank you since we you choose us''',
- 'all_base14':''' meet our demand our sponsor coffe bank''',
- 'all_base15':'''if you need help call as::''',
+'all_base12': 'So whether we live or die, we belong to the Lord. — Romans 14:8',
+'all_base13': 'The children of the Last Day who rose to return Islam to its origin (Sahih Muslim, Hadith 145)',
+'all_base15': 'Speak to us if you want help.',
+
+ 'all_base14':''' Please Follow all our members ''',
+
  'all_base16':'''All Categories''',
- 'all_base17':'''Football''',
+ 'all_base17':'''c''',
  'all_ baseacc':'''myaccount''',
 
+ 'all_baseh':'''b''',
+ 'all_baser':'''a''',
+ 'all_basen':'''Spiritual News''',
 
-
- 'all_baseh':'''Ethiopian Sport Hero''',
- 'all_baser':'''EPL 2015 Match Results''',
- 'all_basen':'''Sport News''',
-
-'all_basen1':'''Updated Sport News''',
-'all_basen2':'''Updated Transfer News''',
+'all_basen1':'''Updated Spiritual News''',
+'all_basen2':'''Comparative Teachings''',
 'all_basen4':'''Football Awards''',
 
 
-'all_baset':'''Transfer News''',
- 'all_basep':''' EPL Players''',
-'all_basecl':''' EPL Clubs''',
-  'all_basec':'''EPL Coachs''',
-  'all_basez':'''Football Awards''',
 
 
 
- 'all_basep0':'''Abubeker Nassir ''',
-    'all_basep2':'''Mignot Debebe''',
- 'all_basep3':'''Getaneh Kebede''',
-  'all_basep4': '''Oumed Oukri''',
-   'all_basep5':'''Suleman Hamid''',
-   'all_basep6':'''Aschalew Tamener''',
-   'all_basep7': '''Shemeles Bekele''',
-  'all_basep8': '''Mignot Debebe''',
-   'all_basep9':'''Dawit Estifanos''',
-   'all_basep10':'''Ramadan Yusef''',
-    'all_basep11':'''Beneyam Demte''',
- 'all_basep12':'''   Saladin Bargicho''',
-  'all_basep13':'''Amanuel Gebremichael''',
-    'all_basep14':'''Fitsum Alemu''',
-  'all_basep15': '''mujib Kassim''',
-   'all_basep16':  '''Shemeles Bekele''',
-  'all_basep17': '''Mesud Mohammed''',
-   'all_basep18':'''Bezabeh Meleyo''',
-   'all_basep19': '''Bereket Amare''',
 
-     'all_basep20': '''abebe lema''',
+'all_baset':'''Comparative Teachings''',
+'all_basep': 'Efoy ',
+'all_basecl': 'Mamaye',
+'all_basec': 'Bini ',
+'all_basedl': 'Buruk ',
+'all_based2': 'Yohad ',
+'all_based10': 'Constantine.',
+'all_based4': 'Buruke',
+'all_based24': 'Epheson ',
+'all_based6': 'Alread',
+'all_based7': 'Lemlem ',
+'all_based8': 'Yohannes',
+'all_based9': 'Bela ',
+'all_based12': 'Nanu ',  # Note: original had a duplicate key for "Christian Page" and "Nanu Page"
+'all_based11': 'Athanasius ',
+'all_based13': 'Word Made Flesh ',
+'all_based28': 'Rd ',
+'all_based14': 'Gua ',
+'all_based16': 'TG ',  # Assuming initials "TG"
+'all_based15': 'Sahi ',
+'all_based17': 'Alation',
+'all_based19': 'Abeba ',
+'all_based20': 'Qal ',
+'all_based25': 'Yonatan ',
+'all_based29': 'Christian ',
+'all_based30': 'Mishael ',
+'all_based31': 'Abuye',
+'all_based32': 'Omega',
+'all_based33': 'Isaiah 48 Apologetics',
+'all_based34': 'Defender of Orthodox',
+'all_based22': 'Viki ',
+'all_based23': 'Peladi ',
+'all_based21': 'Habibi ',  # Corrected duplicate key
+ 'all_based35':'''Ananmos ''',
 
-
-
-'all_basec0':'''Ethiopia Bunna''',
-    'all_basec2':'''Welayta Dicha''',
- 'all_basec3':'''Welayta Dicha''',
-  'all_basec4': '''Hawassa Kenema''',
-   'all_basec5':'''Hadiya Hossana''',
-   'all_basec6':'''Defence Force''',
-   'all_basec7': '''Welayta Dicha''',
-  'all_basec8': '''Faasil Kenema''',
-   'all_basec9':'''Sidama Bunna''',
-   'all_basec10':'''Saint Gorge Club''',
-    'all_basec11':'''Faasil Kenema''',
- 'all_basec12':'''   Adama Kenema''',
-  'all_basec13':'''Bahrdar Kenema''',
-    'all_basec14':'''>Wolayta Decha''',
-  'all_basec15': '''Saint George S.C''',
-   'all_basec16':  '''Sidama Bunna''',
-   'all_basec7': '''Adama City''',
-  'all_basec17': '''arba Minch City''',
-   'all_basec18':'''Dashen Beer FC''',
-   'all_basec19': '''Debub Police''',
-
-     'all_basec20': '''Dire Dawa City''',
+  'all_basez':'''''',
 
 
-'all_basecl0':'''Wubetu Abate''',
-    'all_basecl2':'''Abraham Mebratu''',
- 'all_basecl3':'''Yohannes Sahle''',
-  'all_basecl4': '''Yidnekatchew Tessema''',
-   'all_basecl5':'''Gebremedhin Haile''',
-   'all_basecl6':'''Mengistu Worku''',
-   'all_basecl7': '''Ashenafi Bekele''',
-  'all_basecl8': '''Yohannes Sahle''',
-   'all_basecl9':'''Gebremedhin Haile''',
-   'all_basecl10':'''Abraham Mebratu''',
-    'all_basecl11':'''Wubetu Abate''',
- 'all_basecl12':'''  Ashenafi Bekele''',
-  'all_basecl13':'''Gebremedhin Haile''',
-    'all_basecl14':'''Yohannes Sahle''',
-  'all_basecl15': '''Gebremedhin Haile''',
-   'all_basecl16':  '''Abraham Mebratu''',
-   'all_basecll7': '''Wubetu Abate''',
-  'all_basec17': '''Ashenafi Bekele''',
-   'all_basecl18':'''Gebremedhin Haile''',
-   'all_basecl19': '''Yohannes Sahle''',
 
-     'all_basecl20': '''Yohannes Sahle''',
+ 'all_basep0':'''Chapter 1 ''',
+    'all_basep2':'''Chapter 2''',
+ 'all_basep3':'''Chapter 3''',
+  'all_basep4': '''Chapter 4''',
+   'all_basep5':'''Chapter 5''',
+   'all_basep6':'''Chapter 6''',
+   'all_basep7': '''Chapter 7''',
+  'all_basep8': '''Chapter 8''',
+   'all_basep9':'''Chapter 9''',
+   'all_basep10':'''Chapter 10''',
+    'all_basep11':'''Chapter 11''',
+ 'all_basep12':'''   Chapter 12''',
+  'all_basep13':'''Chapter 13''',
+    'all_basep14':'''Chapter 14''',
+  'all_basep15': '''Chapter 15''',
+   'all_basep16':  '''Chapter 16''',
+  'all_basep17': '''Chapter 17''',
+   'all_basep18':'''Chapter 18''',
+   'all_basep19': '''Chapter 19''',
+
+     'all_basep20': '''Chapter 20''',
+
+
+
+'all_basec0':'''Chapter 21''',
+    'all_basec2':'''Chapter 22''',
+ 'all_basec3':'''Chapter 23''',
+  'all_basec4': '''Chapter 24''',
+   'all_basec5':'''Chapter 25''',
+   'all_basec6':'''Chapter 26''',
+   'all_basec7': '''Chapter 27''',
+  'all_basec8': '''Chapter 28''',
+   'all_basec9':'''Chapter 29''',
+   'all_basec10':'''Chapter 29''',
+    'all_basec11':'''Chapter 29''',
+ 'all_basec12':'''   Chapter 29''',
+  'all_basec13':'''Chapter 29''',
+    'all_basec14':'''>Chapter 29''',
+  'all_basec15': '''Chapter 29''',
+   'all_basec16':  '''Chapter 29''',
+   'all_basec7': '''Chapter 29''',
+  'all_basec17': '''Chapter 29''',
+   'all_basec18':'''Chapter 29''',
+   'all_basec19': '''Chapter 29''',
+
+     'all_basec20': '''Chapter 29''',
+
+
+'all_basecl0':'''Chapter 29''',
+    'all_basecl2':'''Chapter 29''',
+ 'all_basecl3':'''Chapter 29''',
+  'all_basecl4': '''Chapter 29''',
+   'all_basecl5':'''Chapter 29''',
+   'all_basecl6':'''Chapter 29''',
+   'all_basecl7': '''Chapter 29''',
+  'all_basecl8': '''Chapter 29''',
+   'all_basecl9':'''Chapter 29''',
+   'all_basecl10':'''Chapter 29''',
+    'all_basecl11':'''Chapter 29''',
+ 'all_basecl12':'''  Chapter 29''',
+  'all_basecl13':'''Chapter 29''',
+    'all_basecl14':'''Chapter 29''',
+  'all_basecl15': '''Chapter 29''',
+   'all_basecl16':  '''AChapter 29''',
+   'all_basecll7': '''Chapter 29''',
+  'all_basec17': '''Chapter 29''',
+   'all_basecl18':'''Chapter 29''',
+   'all_basecl19': '''Chapter 29''',
+
+     'all_basecl20': '''Chapter 29''',
 
 'all_basesup': '''Support Center''',
 'l_base':'''Review''',
@@ -388,16 +481,24 @@ def translation_dictionary(lang):
         }
 
     if lang == 'es': return {
-               'all_main':'''ተገገገረሀረሀተ''',
+               'all_main':'''''',
         'all_home':'''home''',
+
+        'base': 'موقع الدفاع المسيحي عن العقيدة',
+'all_aboutus5': 'إيفوي وأصدقاؤه - موقع الدفاع المسيحي عن العقيدة',
+'all_base11': 'إذا عشنا أم متنا، فنحن للرب. — رومية 14:8',
+'all_base12': 'أبناء اليوم الآخر الذين قاموا لإعادة الإسلام إلى أصله (صحيح مسلم، حديث 145)',
+'all_base13': 'تحدث معنا إذا أردت المساعدة.',
+'all_base14': 'تحدث معنا إذا أردت المساعدة.',
+'all_base15': 'إذا عشنا أم متنا، فنحن للرب. — رومية 14:8',
        
          'all_pages':'''pages''',
          'all_aboutus':'''About us''',
-         'all_aboutus1':'''Wellcome to Afro Socker Ethiopia-እንኳን ወደ አፍሮ ሶከር ኢትዮጵያ በሰላም መጣቹ''',
+         'all_aboutus1':'''nn''',
 
-         'all_aboutus2':'''አፍሮ ሶከር ኢትዮጵያ በኢትዮጵያ እግር ኳስ ላይ ትኩረቱን አድርጎ የሚሰራ የኦንላይን ሚድያ ነው።sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate id est laborum.''',
+         'all_aboutus2':''' Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate id est laborum.''',
 
-         'all_aboutus3':'''አፍሮ ሶከር ኢትዮጵያ በኢትዮጵያ እግር ኳስ ላይ ትኩረቱን አድርጎ የሚሰራ የኦንላይን ሚድያ ነውinterpre.Donec vitae sapien ut libero venenatis faucibus. Nullam quis ante Etiam sit amet orci eget. Quis commodo odio aenean sed adipiscing. Turpis massa tincidunt dui ut ornare lectus. Auctor elit sed vulputate mi sit amet. Commodo consequat. Duis aute irure dolor in reprehenderit in voluptate id est laborum.''',
+         'all_aboutus3':''' adipiscing. Turpis massa tincidunt dui ut ornare lectus. Auctor elit sed vulputate mi sit amet. Commodo consequat. Duis aute irure dolor in reprehenderit in voluptate id est laborum.''',
 
         'all_aboutus4':'''አቅርቦታችን''',
        'all_aboutus5':'''ምርጥ እቅርቦት''',
@@ -411,6 +512,43 @@ def translation_dictionary(lang):
 
 
 
+'all_basep': ' إيفوي',
+'all_basecl': ' ماماي',
+'all_basec': ' بيني',
+'all_basedl': ' بوروك',
+'all_based2': ' يوهاد',
+'all_based10': ' كوستنتينوس',
+'all_based4': ' بوروكي',
+'all_based24': ' أفسس',
+'all_based6': ' ألريد',
+'all_based7': ' لملم',
+'all_based8': ' يوهانس',
+'all_based9': ' بيلا',
+'all_based12': ' نانو',
+'all_based11': ' أتيناتيوس',
+'all_based13': ' الكلمة المتجسدة',
+'all_based28': ' أردي',
+'all_based14': ' غوا',
+'all_based16': ' تي جي',
+'all_based15': ' ساحي',
+'all_based17': ' ألاتيون',
+'all_based19': ' أبيبا',
+'all_based20': ' الكلمة',
+'all_based25': ' يوناتان',
+'all_based29': ' المسيحيين',
+'all_based30': ' القديس',
+'all_based31': ' أوبوي',
+'all_based32': 'أوميغا',
+'all_based33': 'إشعياء 48 للدفاع عن العقيدة',
+'all_based34': 'مدافع عن الأرثوذكس',
+'all_based22': ' فيكي',
+'all_based23': ' بيلادي',
+'all_based21': ' حبيبي',
+ 'all_based35':'''''',
+
+
+
+
    
    'base':'''አፍሮ ሶከር ኢትዮጵያ''',
  'all_base1':'''Sale Off''',
@@ -420,31 +558,26 @@ def translation_dictionary(lang):
  'all_base5':'''>MFG:''',
  'all_base6':''' Jun 4.2022''',
 
- 'all_base7':''' የህገር ዉስጥ ተጫዋቾችን ''',
- 'all_base8':'''AboutUs ስለእኛ''',
+ 'all_base7':''' OR ''',
+ 'all_base8':'''من نحن''',
  'all_base9':'''Betting''',
 
- 'all_base10':'''Login to your Betting Account''',
- 'all_base11':'''አፍር ሶከር ኢትዮጵያ የናንተ ምርጫ''',
+ 'all_base10':'''اتصل بنا''',
 
- 'all_base12':'''የህገር ዉስጥ ተጫዋቾችን ለአለም እናስተዋውቃለን''',
- 'all_base13':'''ምርጫቹ ስላደረርጋቹን እናመሰግናለለን''',
- 'all_base14':''' የክብር ስፖንሰር-፟ቡና ኢንተርናሽናል ባንከ''',
- 'all_base15':'''እገዛ ከፈለጉ?የደዉሉልን::''',
+
  'all_base16':'''All Categories''',
  'all_base17':'''Football''',
  'all_ baseacc':'''myaccount''',
 
 
 
- 'all_baseh':'''የእኢትየኦጵየ ተጫዋቾች''',
+ 'all_baseh':'''አንቀጸ ብርሃን ሰንበት ትምህርት ቤት''',
  'all_baser':'''የ 2015 የእኢትየኦጵየ ፕርሚሊግ ውጥት
   ''',
  'all_basen':'''ስፖርት ዘና''',
 'all_baset':'''የዝውውር ዝና''',
- 'all_basep':''' የኢትየጵየ ተጫዋቾች''',
-'all_basecl':''' የኢትየጵየ ክልቦች''',
-  'all_basec':'''EPL አሰልጣኞች''',
+
+
   'all_base':'''የእግር ኩዋስ ሽልማት''',
 
 'all_basesup': '''Support Center''',

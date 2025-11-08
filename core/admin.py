@@ -37,13 +37,7 @@ class AddressAdmin(admin.ModelAdmin):
     list_editable = ['address', 'status']
     list_display = ['user', 'address', 'status']
 
-admin.site.register(Product, ProductAdmin)
-admin.site.register(Category, CategoryAdmin)
-admin.site.register(Vendor, VendorAdmin)
-admin.site.register(CartOrder, CartOrderAdmin)
-admin.site.register(CartOrderProducts, CartOrderProductsAdmin)
-admin.site.register(ProductReview, ProductReviewAdmin)
-admin.site.register(wishlist_model, wishlistAdmin)
-admin.site.register(Address, AddressAdmin)
+
+
 
 

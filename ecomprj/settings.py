@@ -158,8 +158,8 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 
 JAZZMIN_SETTINGS = {
-    'site_header': "Desphixs Shop",
-    'site_brand': "You order, we deliver",
+    'site_header': "የአድሚን ፓናል",
+    'site_brand': "የአድሚን ፓናል",
     'site_logo': "assets/imgs/theme/loading.gif",
     'copyright': "desphixs-shop.com",
 }
@@ -188,5 +188,5 @@ CKEDITOR_CONFIGS = {
 }
 
 
-PAYPAL_RECEIVER_EMAIL = 'businessdestiny@gmail.com'
+PAYPAL_RECEIVER_EMAIL = 'efoy@gmail.com'
 PAYPAL_TEST = True

@@ -2,28 +2,106 @@
 {% load static %}
 {% block content %}
 
-<section>
+<section class="blog-post py-5 bg-white">
     <div class="container">
-       
-        <div class="row text-center">
-            <div class="col-xl-10 mx-auto"><img class="img-fluid mb-5"
-                    src="/media/{{blog_obj.image}}"
-                    alt=""></div>
+
+        <!-- Blog Header / Image -->
+        <div class="row justify-content-center mb-4">
+            <div class="col-12 text-center">
+                {% if blog_obj.image %}
+                    <img src="/media/{{ blog_obj.image }}" 
+                         class="img-fluid rounded shadow mb-4 w-100" 
+                         style="max-height: 600px; object-fit: cover;" 
+                         alt="{{ blog_obj.title }}">
+                {% endif %}
+                <h1 class="display-4 fw-bold mb-3">{{ blog_obj.title }}</h1>
+                <p class="text-muted">
+                    <small>Published on {{ blog_obj.created_at|date:"F j, Y" }}</small>
+                </p>
+            </div>
         </div>
-        <div class="row">
-            <div class="col-xl-8 col-lg-10 mx-auto">
-                <div class="text-content">
 
-
-
-                    {{blog_obj.content|safe}}
+        <!-- Blog Content -->
+        <div class="row justify-content-center">
+            <div class="col-xl-8 col-lg-10 col-md-11">
+                <div class="blog-content fs-5 lh-lg text-dark">
+                    {{ blog_obj.content|safe }}
                 </div>
             </div>
         </div>
+
+        <!-- Comments Section -->
+        <div class="row justify-content-center mt-5">
+            <div class="col-xl-8 col-lg-10 col-md-11">
+                <hr class="my-4">
+                <h4 class="mb-4">Comments ({{ comments.count }})</h4>
+
+                <!-- Display existing comments -->
+                {% for comment in comments %}
+                <div class="border rounded p-3 mb-3 bg-light">
+                    <strong>{{ comment.name|default:"Anonymous" }}</strong>
+                    {% if comment.email %}
+                        <span class="text-muted">&lt;{{ comment.email }}&gt;</span>
+                    {% endif %}
+                    <p class="mb-1 text-muted"><small>{{ comment.created_at|date:"F j, Y, g:i a" }}</small></p>
+                    <p>{{ comment.content }}</p>
+                </div>
+                {% empty %}
+                <p>No comments yet. Be the first to comment!</p>
+                {% endfor %}
+
+                <!-- Comment Form -->
+                <div class="comment-form mt-4">
+                    <h5 class="mb-3">Leave a Comment</h5>
+                    <form method="POST">
+                        {% csrf_token %}
+                        <div class="mb-3">
+                            <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea name="content" rows="4" class="form-control" placeholder="Your comment..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Post Comment</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Blog Footer / Share Buttons -->
+       <div class="row justify-content-center mt-5">
+    <div class="col-xl-8 col-lg-10 col-md-11 text-center">
+        <hr class="my-4">
+        <h5 class="mb-3">Share this post</h5>
+
+        {% comment %} Get the absolute URL of the current blog {% endcomment %}
+        {% with request.build_absolute_uri as post_url %}
+        
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/sharer/sharer.php?u={{ post_url }}" 
+           target="_blank" class="btn btn-outline-primary mx-1">
+           <i class="fab fa-facebook-f"></i> Facebook
+        </a>
+
+        <!-- Twitter -->
+        <a href="https://twitter.com/intent/tweet?url={{ post_url }}&text={{ blog_obj.title|urlencode }}" 
+           target="_blank" class="btn btn-outline-info mx-1">
+           <i class="fab fa-twitter"></i> Twitter
+        </a>
+
+        <!-- Pinterest -->
+        <a href="https://pinterest.com/pin/create/button/?url={{ post_url }}&description={{ blog_obj.title|urlencode }}" 
+           target="_blank" class="btn btn-outline-danger mx-1">
+           <i class="fab fa-pinterest"></i> Pinterest
+        </a>
+
+        {% endwith %}
+    </div>
+</div>
+
     </div>
 </section>
 
-
-
-
-    {% endblock content %}
+{% endblock content %}
